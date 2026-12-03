@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website 2 - Lê Đỗ Hoàng Thiện - K235480106068</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <div class="info">
+      <h1>BÀI TẬP LỚN - WEBSITE 2 (GỌI API)</h1>
+      <p><b>Họ và tên:</b> Lê Đỗ Hoàng Thiện</p>
+      <p><b>Mã sinh viên:</b> K235480106068</p>
+      <p><b>Lớp:</b> K59.KTP</p>
+      <p><b>Học phần:</b> Lập trình Web</p>
+      <p><b>Tên miền:</b> web2.hoangthienk59.click</p>
+    </div>
+
+    <div class="panel">
+      <h2>Danh sách sinh viên và số tiền</h2>
+
+      <div class="controls">
+        <label>Số tiền tối thiểu:
+          <input type="number" id="min" placeholder="Ví dụ: 200">
+        </label>
+
+        <label>Sắp xếp:
+          <select id="sapxep">
+            <option value="giam">Giảm dần</option>
+            <option value="tang">Tăng dần</option>
+          </select>
+        </label>
+
+        <button id="btnLoad">Tải dữ liệu từ API</button>
+      </div>
+
+      <p id="status" class="status"></p>
+
+      <div class="summary" id="summary"></div>
+
+      <table id="tbl">
+        <thead>
+          <tr><th>STT</th><th>Họ tên</th><th>Số tiền</th></tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
